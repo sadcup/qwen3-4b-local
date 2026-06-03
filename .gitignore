@@ -1,0 +1,26 @@
+# Local model weights and downloaded artifacts
+models/
+downloads/
+vendor/
+wheels/
+
+# Installer packages
+*.deb
+*.whl
+*.tar.gz
+*.tgz
+*.zip
+
+# Local agent/tooling state
+.agents/
+.codex/
+
+# Runtime and temporary files
+*.log
+*.tmp
+*.swp
+.DS_Store
+
+# Python caches
+__pycache__/
+*.py[cod]

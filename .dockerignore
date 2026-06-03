@@ -1,0 +1,7 @@
+downloads/
+models/
+vendor/**/*.deb
+vendor/**/Miniforge3-Linux-aarch64.sh
+docker-compose-v2_*.deb
+.agents/
+.codex/
